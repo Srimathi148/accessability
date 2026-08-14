@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" data-text-size="normal" data-contrast="normal" data-motion="normal">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>AssistiveConnect — Communication Without Barriers</title>
+<meta name="description" content="AssistiveConnect brings voice, sign communication and live captions together in one accessible platform." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand nav-link" aria-label="AssistiveConnect home">
+      <span class="brand-mark" aria-hidden="true">🤝</span> AssistiveConnect
+    </a>
+    <button id="navToggle" class="btn btn-ghost btn-icon nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#live-demo" class="nav-link">Live Demo</a></li>
+      <li><a href="#bridge" class="nav-link">Communication Bridge</a></li>
+      <li><a href="#mode-select" class="nav-link">Accessibility</a></li>
+      <li><a href="#settings" class="nav-link">Settings</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="emergencyNavBtn" class="btn btn-sm nav-emergency">🆘 Emergency</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">🤝 Voice · Sign · Captions — one platform</p>
+        <h1>Communication Without Barriers.</h1>
+        <p class="lede">One platform. Three ways to connect.</p>
+        <p class="desc">AssistiveConnect brings voice, sign communication and live captions together to make digital communication more accessible.</p>
+        <div class="hero-ctas">
+          <button id="tryBtn" class="btn btn-primary">Try AssistiveConnect</button>
+          <button id="howBtn" class="btn btn-secondary">See How It Works</button>
+        </div>
+      </div>
+      <div class="bridge-visual" aria-hidden="false">
+        <div>
+          <div class="flow-row">
+            <div class="flow-node"><span class="ic">🤟</span>Sign</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node"><span class="ic">🧠</span>Understand</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node"><span class="ic">📝</span>Text</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node"><span class="ic">🔊</span>Voice</div>
+          </div>
+          <div class="thread" style="margin-top:10px;"></div>
+        </div>
+        <div>
+          <div class="flow-row">
+            <div class="flow-node"><span class="ic">🎙️</span>Voice</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node"><span class="ic">🧠</span>Understand</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node"><span class="ic">📝</span>Text</div>
+          </div>
+          <div class="thread" style="margin-top:10px;"></div>
+        </div>
+        <p class="bridge-caption">This is the same bridge used live in the Communication Bridge section below.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MODE SELECT ============ -->
+  <section id="mode-select" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Get started</p>
+        <h2>How would you like to interact?</h2>
+        <p>Pick a starting point — you can always switch later using the navigation bar or Settings.</p>
+      </div>
+      <div class="grid grid-3">
+        <button class="mode-card" data-mode="voice">
+          <span class="ic">🎙️</span>
+          <h3>Voice Mode</h3>
+          <p>Talk to AssistiveConnect using your voice.</p>
+        </button>
+        <button class="mode-card" data-mode="sign">
+          <span class="ic">🤟</span>
+          <h3>Sign Mode</h3>
+          <p>Use your camera and hand signs.</p>
+        </button>
+        <button class="mode-card" data-mode="visual">
+          <span class="ic">📝</span>
+          <h3>Visual Mode</h3>
+          <p>Use text, captions and visual controls.</p>
+        </button>
+      </div>
+      <p style="margin-top:22px;">
+        <button id="manualNavBtn" class="btn btn-ghost btn-sm">Or just browse manually →</button>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how-it-works" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Process</p>
+        <h2>How AssistiveConnect works</h2>
+        <p>Every input — spoken, signed, or typed — flows through the same understanding layer into a shared, readable result.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card"><div class="ic" aria-hidden="true">🧑</div><h3>1. User</h3><p>You choose voice, sign, or speech as your starting point.</p></div>
+        <div class="card"><div class="ic" aria-hidden="true">🎙️🤟</div><h3>2. Capture</h3><p>Your microphone or camera captures voice or gesture, only when you start it.</p></div>
+        <div class="card"><div class="ic" aria-hidden="true">🧠</div><h3>3. Processing</h3><p>Intent matching or gesture classification runs directly in your browser.</p></div>
+        <div class="card"><div class="ic" aria-hidden="true">📝🔊</div><h3>4. Shared result</h3><p>The result appears as text, captions, or speech — ready to communicate.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES / WHY ============ -->
+  <section id="features" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why AssistiveConnect</p>
+        <h2>Built around real interaction needs</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="card"><div class="ic">♿</div><h3>Accessible</h3><p>Designed around different interaction needs.</p></div>
+        <div class="card"><div class="ic">🤝</div><h3>Inclusive</h3><p>Voice, text and camera interaction, side by side.</p></div>
+        <div class="card"><div class="ic">⚡</div><h3>Interactive</h3><p>Real-time feedback for every action you take.</p></div>
+        <div class="card"><div class="ic">🧩</div><h3>Extensible</h3><p>Prepared for future AI and machine-learning models.</p></div>
+      </div>
+
+      <div class="grid grid-4" style="margin-top:20px;">
+        <div class="card"><div class="ic">🤟</div><h3>For Sign Communication</h3><p>Turns a limited, supported set of hand gestures into readable text and speech.</p></div>
+        <div class="card"><div class="ic">👁️</div><h3>For Visual Accessibility</h3><p>Provides voice-first navigation for blind and low-vision users.</p></div>
+        <div class="card"><div class="ic">🧏</div><h3>For Hearing Accessibility</h3><p>Provides real-time speech captions for deaf and hard-of-hearing users.</p></div>
+        <div class="card"><div class="ic">🤝</div><h3>For Everyone</h3><p>A common communication bridge that connects every mode together.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIVE DEMO ============ -->
+  <section id="live-demo" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Live Demo</p>
+        <h2>See it working — not staged</h2>
+        <p>These panels are shortcuts into the real, working feature panels below. Nothing here is a scripted animation — every status reflects the live state of the actual feature.</p>
+      </div>
+      <div class="demo-grid">
+        <div class="demo-panel">
+          <h4>🤟 Sign Detection <span class="tag live">Live</span></h4>
+          <p>Real webcam hand-landmark detection with supported-gesture recognition.</p>
+          <button class="btn btn-secondary btn-sm demo-jump" data-target="#sign-mode">Open Sign Detection ↓</button>
+        </div>
+        <div class="demo-panel">
+          <h4>🎙️ Voice Assistant <span class="tag live">Live</span></h4>
+          <p>Real speech recognition with natural-language intent matching and confirmation.</p>
+          <button class="btn btn-secondary btn-sm demo-jump" data-target="#voice-mode">Open Voice Assistant ↓</button>
+        </div>
+        <div class="demo-panel">
+          <h4>🧏 Live Captions <span class="tag live">Live</span></h4>
+          <p>Real-time speech-to-text captioning from your microphone.</p>
+          <button class="btn btn-secondary btn-sm demo-jump" data-target="#captions-mode">Open Live Captions ↓</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGN MODE ============ -->
+  <section id="sign-mode" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">🤟 Sign Communication</p>
+        <h2>Camera-based hand &amp; gesture detection</h2>
+        <p>A limited, clearly-labeled set of supported gestures is recognized in your browser. This is not full sign-language translation — the architecture is prepared so a trained sign-language model can be added later.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <span id="signPill" class="status-pill"><span class="status-dot"></span><span id="signPillText">Camera off</span></span>
+          <span class="tag live">Live detection</span>
+        </div>
+        <div class="grid grid-2" style="align-items:start;">
+          <div>
+            <div class="cam-wrap">
+              <video id="signVideo" playsinline muted aria-label="Live camera feed for sign detection"></video>
+              <canvas id="signCanvas" aria-hidden="true"></canvas>
+              <div id="camPlaceholder" class="cam-placeholder">
+                <span class="ic">📷</span>
+                <p style="margin:0;">Camera is off. Start the camera to begin gesture detection.</p>
+              </div>
+            </div>
+            <div class="controls-row">
+              <button id="startCamBtn" class="btn btn-primary">▶️ Start Camera</button>
+              <button id="stopCamBtn" class="btn btn-secondary" disabled>⏹️ Stop Camera</button>
+            </div>
+            <p id="signSubStatus" class="live-msg" role="status">Camera is off.</p>
+          </div>
+          <div>
+            <h3 style="font-size:1rem;">Detected result</h3>
+            <div id="signOutput" class="caption-box" style="min-height:100px; font-size:calc(1.8rem * var(--text-scale));">—</div>
+            <p id="signDetail" class="live-msg" role="status">Hand: not detected</p>
+            <button id="speakSignBtn" class="btn btn-ghost btn-sm" disabled>🔊 Speak detected sign</button>
+            <p class="live-msg" style="margin-top:14px;">Supported signs (demo set): <strong>open palm → HELLO</strong>, <strong>fist → STOP</strong>, <strong>thumbs up → YES</strong>, <strong>peace sign → PEACE</strong>, <strong>pointing finger → HELP</strong>. All other gestures are marked unsupported.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VOICE MODE ============ -->
+  <section id="voice-mode" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">🎙️ Voice-First Assistant</p>
+        <h2>Talk to AssistiveConnect naturally</h2>
+        <p>No exact commands required — describe what you need in your own words.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <span id="voicePill" class="status-pill"><span class="status-dot"></span><span id="voicePillText">State: idle</span></span>
+          <span class="tag live">Live speech recognition</span>
+        </div>
+        <p id="voiceUnsupported" class="status-pill err" hidden style="display:inline-flex;">Your browser does not support speech recognition. Please use a supported browser such as a recent version of Chrome.</p>
+
+        <div style="text-align:center; padding: 10px 0;">
+          <div id="micOrb" class="mic-orb" role="button" tabindex="0" aria-label="Tap to speak to the voice assistant">
+            <div class="waveform" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <p id="voiceStateLabel" style="font-family:var(--font-display); font-weight:600; margin-top:14px;">🎙️ Tap to speak</p>
+        </div>
+
+        <div id="voiceTranscript" class="voice-transcript" role="status">Say something like “I want to use hand signs” or “Show me subtitles.”</div>
+
+        <div id="voiceConfirm" class="voice-confirm" hidden>
+          <button id="confirmYes" class="btn btn-primary btn-sm">✅ Yes</button>
+          <button id="confirmNo" class="btn btn-secondary btn-sm">❌ No</button>
+        </div>
+
+        <div class="controls-row" style="margin-top:20px;">
+          <button id="repeatBtn" class="btn btn-ghost btn-sm">🔁 Repeat last instruction</button>
+        </div>
+        <p class="live-msg" style="margin-top:14px;">Try: “Open sign language”, “I want captions”, “Help me communicate”, “Home”, “Repeat”, “Stop”.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAPTIONS / VISUAL MODE ============ -->
+  <section id="captions-mode" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">🧏 Deaf &amp; Hard-of-Hearing Mode</p>
+        <h2>Live captions</h2>
+        <p>Real-time speech-to-text from your microphone, shown in a large high-contrast caption area.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <span id="capPill" class="status-pill"><span class="status-dot"></span><span id="capPillText">Microphone stopped</span></span>
+          <span class="tag live">Live transcription</span>
+        </div>
+        <p id="capUnsupported" class="status-pill err" hidden style="display:inline-flex;">Your browser does not support speech recognition. Please use a supported browser such as a recent version of Chrome.</p>
+
+        <div id="captionBox" class="caption-box">Press Start Captions and begin speaking.</div>
+
+        <div class="controls-row">
+          <button id="startCapBtn" class="btn btn-primary">▶️ Start Captions</button>
+          <button id="pauseCapBtn" class="btn btn-secondary" disabled>⏸️ Pause</button>
+          <button id="stopCapBtn" class="btn btn-secondary" disabled>⏹️ Stop</button>
+          <button id="clearCapBtn" class="btn btn-ghost">🧹 Clear</button>
+        </div>
+
+        <div class="controls-row">
+          <div class="field">
+            <label id="capFontLabel">Font size</label>
+            <div class="seg" id="capFontSeg" role="group" aria-labelledby="capFontLabel">
+              <button data-value="s" aria-pressed="false">S</button>
+              <button data-value="m" aria-pressed="true">M</button>
+              <button data-value="l" aria-pressed="false">L</button>
+              <button data-value="xl" aria-pressed="false">XL</button>
+            </div>
+          </div>
+          <div class="field">
+            <label id="capContrastLabel">Caption contrast</label>
+            <div class="seg" id="capContrastSeg" role="group" aria-labelledby="capContrastLabel">
+              <button data-value="normal" aria-pressed="true">Normal</button>
+              <button data-value="high" aria-pressed="false">High contrast</button>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="font-size:.95rem; margin-top:22px;">Caption history</h3>
+        <div id="capHistory" class="caption-history"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMMUNICATION BRIDGE ============ -->
+  <section id="bridge" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">🤝 Communication Bridge</p>
+        <h2>Not three separate tools — one bridge</h2>
+        <p>This section fills in live as you use Sign Communication and Live Captions above, showing how different users could talk to each other through AssistiveConnect.</p>
+      </div>
+      <div class="bridge-demo">
+        <div class="bridge-dir">
+          <h4>🤟 Sign → Text → Voice</h4>
+          <div class="bridge-io">
+            <div>
+              <div class="io-label">Camera detects</div>
+              <div id="bridgeSignOut" class="io-box">Waiting for a supported sign…</div>
+            </div>
+            <button id="bridgeSpeakBtn" class="btn btn-ghost btn-sm" style="align-self:flex-start;">🔊 Speak this</button>
+          </div>
+        </div>
+        <div class="bridge-dir">
+          <h4>🎙️ Voice → Text</h4>
+          <div class="bridge-io">
+            <div>
+              <div class="io-label">Microphone hears</div>
+              <div id="bridgeVoiceOut" class="io-box">Waiting for captioned speech…</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMPACT ============ -->
+  <section id="impact" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Impact</p>
+        <h2>Technology that connects</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="card"><h3>Built for real interaction, not a demo trick</h3><p>Every control on this page is functional: cameras start, microphones listen, and speech is genuinely recognized in your browser — nothing here is a mockup.</p></div>
+        <div class="card"><h3>Room to grow</h3><p>The sign-detection layer is intentionally modular, so a trained sign-language model can be dropped in without changing the surrounding product.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SETTINGS ============ -->
+  <section id="settings" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">⚙️ Settings</p>
+        <h2>Accessibility settings</h2>
+        <p>These controls apply across the whole site immediately.</p>
+      </div>
+      <div class="settings-grid">
+        <div class="setting-block">
+          <h3 id="textSizeLabel">Text size</h3>
+          <div class="seg" id="textSizeSeg" role="group" aria-labelledby="textSizeLabel">
+            <button data-value="small" aria-pressed="false">Small</button>
+            <button data-value="normal" aria-pressed="true">Normal</button>
+            <button data-value="large" aria-pressed="false">Large</button>
+            <button data-value="xl" aria-pressed="false">Extra Large</button>
+          </div>
+        </div>
+        <div class="setting-block">
+          <h3 id="contrastLabel">Contrast</h3>
+          <div class="seg" id="contrastSeg" role="group" aria-labelledby="contrastLabel">
+            <button data-value="normal" aria-pressed="true">Normal</button>
+            <button data-value="high" aria-pressed="false">High Contrast</button>
+          </div>
+        </div>
+        <div class="setting-block">
+          <h3 id="motionLabel">Motion</h3>
+          <div class="seg" id="motionSeg" role="group" aria-labelledby="motionLabel">
+            <button data-value="normal" aria-pressed="true">Normal animations</button>
+            <button data-value="reduced" aria-pressed="false">Reduced motion</button>
+          </div>
+        </div>
+        <div class="setting-block">
+          <h3 id="voiceOnLabel">Voice guidance</h3>
+          <div class="seg" id="voiceSeg" role="group" aria-labelledby="voiceOnLabel">
+            <button data-value="on" aria-pressed="true">Voice On</button>
+            <button data-value="off" aria-pressed="false">Voice Off</button>
+          </div>
+        </div>
+        <div class="setting-block">
+          <h3 id="rateLabel">Speech speed</h3>
+          <input type="range" id="rateSlider" min="0.6" max="1.6" step="0.1" value="1" aria-labelledby="rateLabel" />
+          <p class="live-msg">Current speed: <span id="rateVal">1x</span></p>
+        </div>
+        <div class="setting-block">
+          <h3 id="voiceSelLabel">Voice selection</h3>
+          <select id="voiceSelect" aria-labelledby="voiceSelLabel"><option value="">Loading voices…</option></select>
+        </div>
+        <div class="setting-block">
+          <h3 id="langLabel">Language</h3>
+          <select id="langSelect" aria-labelledby="langLabel">
+            <option value="en-US">English</option>
+            <option value="hi-IN">Hindi</option>
+            <option value="kn-IN">Kannada</option>
+          </select>
+          <p id="langNote" class="live-msg" style="margin-top:8px;">Speech features will use English. Actual availability depends on your browser and operating system.</p>
+        </div>
+        <div class="setting-block">
+          <h3>Repeat last instruction</h3>
+          <button id="repeatBtn" class="btn btn-ghost">🔁 Repeat</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>
+      <div class="brand" style="margin-bottom:8px;"><span class="brand-mark" aria-hidden="true">🤝</span> AssistiveConnect</div>
+      <p style="color:var(--text-dim); margin:0;">Communication Without Barriers.</p>
+      <p class="privacy-note">Camera and microphone access are used only for the accessibility features you activate. Nothing is recorded or transmitted unless a specific feature explicitly says so.</p>
+      <p class="privacy-note">© <span id="year"></span> AssistiveConnect. Hackathon prototype.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#mode-select" class="nav-link">Accessibility</a></li>
+      <li><a href="#home" class="nav-link">Privacy</a></li>
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#home" id="emergencyNavBtn2">Contact / Emergency</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- ============ EMERGENCY OVERLAY ============ -->
+<div id="emergencyOverlay" class="emergency-overlay" role="dialog" aria-modal="true" aria-labelledby="emergencyTitle" aria-hidden="true">
+  <h2 id="emergencyTitle">🆘 Emergency assistance mode</h2>
+  <p>If you are in immediate danger, contact your local emergency number now. This screen provides simple assistance actions.</p>
+  <div class="emergency-actions">
+    <button id="emergencySpeakBtn" class="btn btn-primary">🔊 Speak emergency message</button>
+    <button id="emergencyLocationBtn" class="btn btn-secondary">📍 Share my location</button>
+    <p id="emergencyStatus" class="emergency-status" role="status"></p>
+    <button id="emergencyCloseBtn" class="btn btn-ghost">↩️ Return to normal mode</button>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="live-region" class="sr-only" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</body>
+</html>
